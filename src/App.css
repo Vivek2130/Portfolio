@@ -1,0 +1,24 @@
+/* App.css - Overall Layout Structure */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
+
+/* Base styles for sections */
+section {
+  padding: 6rem 0;
+  position: relative;
+}
+
+/* Remove default Vite styles that conflict */
+#root {
+  max-width: unset;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
